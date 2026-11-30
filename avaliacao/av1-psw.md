@@ -8,7 +8,7 @@ A nota de cada aluno é a parte comum do grupo mais a qualidade individual. Quem
 | --- | ---: |
 | Gabriel Felipe Martins da Silva | 100 |
 | Rafael Duarte Yahata | 98 |
-| Rafael Voigt Villas Boas | 60 |
+| Rafael Voigt Villas Boas | 98 |
 
 ## Parte comum — 60/60
 
@@ -47,6 +47,6 @@ Desconto na parte individual:
 
 `frontend/src/data/api.js` só segue em frente quando a resposta vem com sucesso. O filtro, a placa e a preservação do histórico na remoção do item funcionaram na tela.
 
-## Rafael Voigt Villas Boas — 60
+## Rafael Voigt Villas Boas — 98
 
-Não há commit no nome dele. O refinamento e o histórico de contribuições atribuem a ele o kit visual, os serviços e a verificação final, com 2 horas registradas pela equipe. O Tailwind e os serviços estão nos commits de Rafael Duarte Yahata e de Gabriel Felipe Martins da Silva. O commit `0c66171`, de autor Codex, registra a revisão documental e diz que não alterou o código funcional. A nota é a parte comum do grupo, 60 pontos. Sem commit, não há parte individual a avaliar.
+Na entrega da AV1 não havia commit no nome dele. O refinamento e o histórico de contribuições atribuem a ele o kit visual, os serviços e a verificação final, com 2 horas registradas pela equipe. O Tailwind e os serviços daquela entrega estão nos commits de Rafael Duarte Yahata e de Gabriel Felipe Martins da Silva. A partir de 16/11 a `main` tem commits no nome dele: cadastro, login, JWT e o cliente com Bearer. A nota fica em 98, a menor nota individual do grupo.
