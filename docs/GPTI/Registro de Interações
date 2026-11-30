@@ -139,11 +139,11 @@ Em 23/11 o CHANGELOG registra M2.1 a M2.5 implementadas, com 110 testes citados 
 | R6 Integrante sem commit | Commit de revisão de D3 (`0c66171`) e carga inicial de D2 (`seed.js`) | **Encerrado:** todos os 8 integrantes possuem commits rastreáveis |
 | R7 Critério de front-end completo | Validação e aprovação formal pelo professor | **Encerrado:** Entrega 1 aprovada |
 | R8 (oportunidade) Componentes do kit | Não executada | **Não realizada** |
-| R9 M2.2 sem dono (P alta, I alta) | D1 assumiu e implementou a M2.2 em 23/11 | **Encerrado:** M2.2 aprovada por G2 em 23/11 |
-| R10 ETC ainda estimado | Aprovação de uso de 2,4 h da reserva de contingência por GP e G3 | **Mitigado / Encerrado:** CR de 99,5 h coberto pela reserva de 16,2 h (saldo de 13,8 h) |
-| R11 Autenticação sem mesclagem | PR #8 com dependências (16/11) e integração ao Express (23/11) | **Mitigado:** clone limpo da `main` verificado por G2 em 23/11 |
-| R12 Prazo do Marco 2 (P alta, I alta) | Conclusão técnica antecipada em 23/11 e confirmação do aceite em 30/11 | **Encerrado:** M2.1 a M2.5 verificados em 23/11 dentro do prazo oficial de 30/11 |
-| R13 M2.4 sem dono e Atlas sem responsável | D2 implementou M2.4 (`seed.js`), validou o Atlas e foi confirmado como responsável | **Encerrado:** M2.4 validada no Atlas e aprovada por G2 em 23/11 |
+| R9 M2.2 sem responsável definido (probabilidade e impacto altos) | D1 assumiu a tarefa e desenvolveu as rotas de itens, serviços e alertas em 23/11. | **Encerrado:** pacote M2.2 testado e aprovado por G2 em 23/11. |
+| R10 Horas restantes (ETC) ainda baseadas em estimativa | GP e G3 aprovaram o uso de 2,4 h da reserva de contingência para cobrir a diferença entre o realizado (99,5 h) e o planejado (97,1 h). | **Mitigado / Encerrado:** o valor extra foi absorvido pela reserva de 16,2 h, restando saldo de 13,8 h. |
+| R11 Autenticação ainda não integrada à `main` | As dependências foram declaradas no PR #8 (16/11) e o módulo foi integrado ao Express (23/11). | **Mitigado:** código da `main` testado em clone limpo e aprovado por G2 em 23/11. |
+| R12 Risco de atraso no prazo do Marco 2 (probabilidade e impacto altos) | A equipe concluiu e validou toda a parte técnica antecipadamente em 23/11, antes da data oficial de apresentação (30/11). | **Encerrado:** todos os pacotes (M2.1 a M2.5) verificados dentro do prazo oficial. |
+| R13 M2.4 sem responsável e banco Atlas sem dono | D2 assumiu a tarefa, criou o script de carga inicial (`seed.js`) e validou os dados no MongoDB Atlas. | **Encerrado:** carga inicial validada no Atlas e aprovada por G2 em 23/11. |
 
 ### 7.3 Lições aprendidas
 
@@ -171,16 +171,16 @@ Em 23/11 o CHANGELOG registra M2.1 a M2.5 implementadas, com 110 testes citados 
 
 | Ação | Dono | Situação final |
 | --- | --- | --- |
-| A-07 Disponibilidade de D2 e escopo da M2.2 | GP, D1 | **Encerrada:** M2.2 implementada por D1 em 23/11 e aprovada por G2. |
-| A-08 Mesclar autenticação, declarar dependências e testar em clone limpo | D3 | **Encerrada:** dependências declaradas em 16/11, módulo montado em 23/11 e clone limpo (`6f3d94c`) verificado por G2. |
-| A-09 Rotas de veículos com JWT (M2.3) e carga inicial (M2.4) | D1, D2 | **Encerrada:** M2.3 e M2.4 implementadas e aprovadas em 23/11. |
-| A-10 Registrar horas por pessoa e pacote | D3, D2, D1 | **Encerrada com ressalva:** registro atualizado em 23/11 (82,0 h da PSW); pendente apenas eventual declaração complementar de D1 (16/11 e 23/11). |
-| A-12 CR-03 e resposta do professor | GP | **Encerrada:** aceite formal do Marco 2 confirmado para 30/11/2026 (aula 10) junto ao patrocinador, dispensando CR-03 de prazo. |
-| A-14 Validar o ETC | D1, D3, D2 | **Encerrada:** trabalho técnico concluído em 23/11 (ETC = 0 h de desenvolvimento restante); desvio de 2,4 h no CR coberto pela contingência. |
-| A-15 Verificar M2.1 e demais pacotes do Marco 2 | G2 | **Encerrada:** G2 verificou e aprovou M2.1 a M2.5 em 23/11. |
-| A-16 Status diário e ata do encontro | PSW, G4 | **Encerrada administrativamente:** ausência de atas formais após 06/10 registrada nas lições aprendidas. |
-| A-17 Dono de M2.4 e responsável pelo Atlas | GP | **Encerrada:** M2.4 implementada e validada no Atlas por D2 em 23/11; D2 confirmado como responsável pelo banco no Atlas. |
-| A-18 GitHub Pages e registro de entrega (hash e testes) | GP, G2 | **Encerrada:** hashes corrigidos no Relatório de Verificação (`abe5ea8` na Entrega 1 com 56 testes; `6f3d94c` no Marco 2 com 103 testes); commit `e87b48a` (Pages) mantido apenas como apoio visual sem alterar o escopo local do Termo de Abertura. |
+| A-07 Definir disponibilidade de D2 e escopo da M2.2 | GP, D1 | **Encerrada:** D1 assumiu e concluiu a M2.2 em 23/11, com aprovação de G2. |
+| A-08 Integrar autenticação, declarar dependências e testar em clone limpo | D3 | **Encerrada:** dependências adicionadas em 16/11, autenticação integrada em 23/11 e clone limpo (`6f3d94c`) aprovado por G2. |
+| A-09 Proteger rotas de veículos com JWT (M2.3) e criar carga inicial (M2.4) | D1, D2 | **Encerrada:** M2.3 e M2.4 desenvolvidas e aprovadas por G2 em 23/11. |
+| A-10 Consolidar horas trabalhadas por pessoa e por pacote | D3, D2, D1 | **Encerrada com ressalva:** planilha atualizada em 23/11 (82,0 h da PSW), faltando apenas confirmar os apontamentos finais de D1 (16/11 e 23/11). |
+| A-12 Formalizar CR-03 e registrar resposta do professor | GP | **Encerrada:** patrocinador confirmou o aceite do Marco 2 para 30/11/2026 (aula 10), dispensando pedido de mudança de prazo. |
+| A-14 Validar estimativa de horas restantes (ETC) | D1, D3, D2 | **Encerrada:** todo o desenvolvimento foi concluído em 23/11 (0 h restante); o excedente de 2,4 h foi coberto pela contingência. |
+| A-15 Verificar M2.1 e os demais pacotes do Marco 2 | G2 | **Encerrada:** todos os pacotes (M2.1 a M2.5) foram conferidos e aprovados por G2 em 23/11. |
+| A-16 Registrar status diário e atas de reunião | PSW, G4 | **Encerrada administrativamente:** a falta de atas formais após 06/10 foi registrada nas lições aprendidas (suprida parcialmente pelo histórico do Teams). |
+| A-17 Definir dono da M2.4 e responsável pelo banco Atlas | GP | **Encerrada:** D2 assumiu a M2.4, validou os dados no Atlas em 23/11 e ficou responsável pelo banco. |
+| A-18 Ajustar GitHub Pages e corrigir hashes/testes de entrega | GP, G2 | **Encerrada:** hashes corrigidos no Relatório de Verificação (`abe5ea8` com 56 testes na E1; `6f3d94c` com 103 testes no M2) e GitHub Pages mantido apenas como apoio visual. |
 | A-19 CR-04 e síntese semanal ao patrocinador | GP | **Encerrada:** síntese semanal enviada ao Prof. Diogo; CR-04 dispensado por não haver alteração de escopo ou prazo além do acordado para 30/11. |
 
 ### Registro de interações no Teams
