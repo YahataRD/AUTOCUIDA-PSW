@@ -1,22 +1,23 @@
-# AV2 de GPTI — Status Reports 1 a 3
+# AV2 de GPTI
 
 Repositório: https://github.com/YahataRD/AUTOCUIDA-PSW
 
-A nota abaixo é dos três relatórios. O termo de encerramento é a entrega de 07/12 e entra na soma depois. A nota é do grupo.
+A nota abaixo soma os três relatórios e o termo de encerramento. A nota é do grupo.
 
-| Aluno | Nota destes três relatórios |
+| Aluno | Nota |
 | --- | ---: |
-| Patrick Cruz Azevedo | 69/75 |
-| Hugo Lima de Almeida Antunes Aguiar | 69/75 |
-| Ronald Teixeira de Assis | 69/75 |
-| Rodrigo Americo Nascimento D'Icarahy | 69/75 |
-| Thiago Souza da Silva | 69/75 |
+| Patrick Cruz Azevedo | 69/100 |
+| Hugo Lima de Almeida Antunes Aguiar | 69/100 |
+| Ronald Teixeira de Assis | 69/100 |
+| Rodrigo Americo Nascimento D'Icarahy | 69/100 |
+| Thiago Souza da Silva | 69/100 |
 
 | Relatório | Arquivo | Nota |
 | --- | --- | ---: |
 | Status Report 1 | `docs/GPTI/05-relatório-de-verificacao-de-escopo.md` | 23/25 |
 | Status Report 2 | `docs/GPTI/Status Report 2.md` | 22/25 |
 | Status Report 3 | `docs/GPTI/Status Report 3.md` | 24/25 |
+| Termo de encerramento | `docs/GPTI/Relatório Final.md` | 0/25 |
 
 A planilha da conta está em `docs/GPTI/planilha-horas-valor-agregado.md` e em `docs/GPTI/AutoCUIDA_Horas_e_Valor_Agregado.xlsx`.
 
@@ -32,6 +33,8 @@ Data de status 02/11/2026, período de 07/10 a 02/11. Responde as três pergunta
 
 Data de status 16/11/2026. Atualiza escopo, cronograma, caminho crítico, valor agregado e capacidade, e traz a posição planejada e a atual de cada parte, mensagem enviada e recebida, e o registro de riscos com resposta e efeito. O ponto que fica de fora é dado que o relatório ainda marca como estimativa do trabalho restante.
 
-## Encerramento
+## Termo de encerramento — 0/25
 
-O link do Teams aponta a pasta `docs/GPTI` na `main`. O arquivo de encerramento lido é `docs/GPTI/Relatório Final.md`. A nota desse documento não entra aqui.
+O arquivo está em `docs/GPTI/Relatório Final.md`, na `main`.
+
+O componente fica em 0. O arquivo percorre objetivo, horas, cronograma, qualidade, comunicações, riscos e lições, e termina pedindo o aceite formal do Marco 2 na aula de 30/11. O arquivo não traz campo de assinatura do patrocinador.
