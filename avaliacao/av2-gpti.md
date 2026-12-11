@@ -6,18 +6,18 @@ A nota abaixo soma os três relatórios e o termo de encerramento. A nota é do 
 
 | Aluno | Nota |
 | --- | ---: |
-| Patrick Cruz Azevedo | 69/100 |
-| Hugo Lima de Almeida Antunes Aguiar | 69/100 |
-| Ronald Teixeira de Assis | 69/100 |
-| Rodrigo Americo Nascimento D'Icarahy | 69/100 |
-| Thiago Souza da Silva | 69/100 |
+| Patrick Cruz Azevedo | 89/100 |
+| Hugo Lima de Almeida Antunes Aguiar | 89/100 |
+| Ronald Teixeira de Assis | 89/100 |
+| Rodrigo Americo Nascimento D'Icarahy | 89/100 |
+| Thiago Souza da Silva | 89/100 |
 
 | Relatório | Arquivo | Nota |
 | --- | --- | ---: |
 | Status Report 1 | `docs/GPTI/05-relatório-de-verificacao-de-escopo.md` | 23/25 |
 | Status Report 2 | `docs/GPTI/Status Report 2.md` | 22/25 |
 | Status Report 3 | `docs/GPTI/Status Report 3.md` | 24/25 |
-| Termo de encerramento | `docs/GPTI/Relatório Final.md` | 0/25 |
+| Termo de encerramento | `docs/GPTI/Relatório Final.md` | 20/25 |
 
 A planilha da conta está em `docs/GPTI/planilha-horas-valor-agregado.md` e em `docs/GPTI/AutoCUIDA_Horas_e_Valor_Agregado.xlsx`.
 
@@ -49,11 +49,11 @@ Três pontos menores. A matriz da §4 fecha requisitos inteiros como "Atendido",
 
 Sobre comunicações: a recepção pelo patrocinador ("Sim: ... aprovados") não cita documento, e os relatos da PSW vêm de mensagens do grupo ("print anexado"). Print de WhatsApp é último recurso e exige autorização de todos. Prefiram ata, e-mail, issue ou comentário em PR. Faltou também registrar se houve mentoria e com que evidência.
 
-## Termo de encerramento — 0/25
+## Termo de encerramento — 20/25
 
-**Portas.** Lição aprendida: presente (§7.3, tabela "Sucesso / Sem sucesso", e "Comentários gerais sobre a gestão"). Campo de assinatura do patrocinador: ausente. O único campo sobre o patrocinador é a linha da §1, "| Patrocinador | Prof. Diogo Silveira Mendonça |". O arquivo termina com "**Próximo passo final:** realização da apresentação e obtenção do aceite formal do Marco 2 junto ao patrocinador ... na aula do dia **30/11/2026**." Na aula de 16/11 foi pedido um campo que diga explicitamente que é para o patrocinador assinar para encerrar o projeto, algo como "Assine aqui para encerrar o projeto: ____ Data: ____". Ele pode ficar em branco, mas tem que existir. Sem ele, o termo é um relatório, não um pedido de encerramento, e o componente fica em 0.
+**Portas.** Lição aprendida: presente (§7.3, tabela "Sucesso / Sem sucesso", e "Comentários gerais sobre a gestão"). Campo de assinatura do patrocinador: ausente. O único campo sobre o patrocinador é a linha da §1, "| Patrocinador | Prof. Diogo Silveira Mendonça |". O arquivo termina com "**Próximo passo final:** realização da apresentação e obtenção do aceite formal do Marco 2 junto ao patrocinador ... na aula do dia **30/11/2026**." Na aula de 16/11 foi pedido um campo que diga explicitamente que é para o patrocinador assinar para encerrar o projeto, algo como "Assine aqui para encerrar o projeto: ____ Data: ____". Ele pode ficar em branco, mas tem que existir. Sem ele, o termo é um relatório, não um pedido de encerramento, e a falta dele custa 5 pontos.
 
-São 5 pontos do termo de abertura, 6 das seis áreas, 4 do que ficou de fora, 5 de desempenho e arquivo e 5 de lições.
+São 5 pontos do termo de abertura, 6 das seis áreas, 4 do que ficou de fora, 5 de desempenho e arquivo e 5 de lições, 25 no total, menos os 5 do campo de assinatura.
 
 **O que ficou bom.** Os objetivos O1 a O4 do Termo de Abertura estão confrontados um a um, com evidência (clone limpo `6f3d94c`, `git shortlog`). As seis áreas estão cobertas: custo e escopo na §4, tempo na §5, qualidade na §6, comunicações na §7.1 e riscos na §7.2. Há previsto × realizado por pacote. As ações do Report 3 estão fechadas uma a uma, e o arquivo corrige o hash da Entrega 1 (ISS-14).
 
